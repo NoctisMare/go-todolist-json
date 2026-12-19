@@ -33,7 +33,7 @@ go version
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/go-todolist-json.git
+git clone https://github.com/NoctisMare/go-todolist-json.git
 ```
 
 Navigate into the project directory:
@@ -81,11 +81,20 @@ Tasks are saved and loaded without requiring an external database.
 
 ```text
 go-todolist-json/
-│
-├── main.go
-├── data.json
-├── go.mod
-└── README.md
+├── cmd
+│   └── todo
+│       └── main.go
+├── data
+│   └── todos.json
+└── internal
+    ├── input
+    │   └── input.go
+    ├── storage
+    │   └── json.go
+    ├── terminal
+    │   └── clear.go
+    └── todo
+        └── todo.go
 ```
 
 _The structure above is an example and may vary depending on your implementation._
